@@ -1,0 +1,153 @@
+[2026-12-04 12:30:39 +0300] [507] [INFO] Starting gunicorn 27.0.1
+[2026-12-04 12:30:39 +0300] [507] [INFO] Listening at: http://127.0.0.1:5000 (507)
+[2026-12-04 12:30:39 +0300] [507] [INFO] Using worker: gthread
+[2026-12-04 12:30:39 +0300] [509] [INFO] Booting worker with pid: 509
+[2026-12-04 12:30:39 +0300] [507] [INFO] Control socket listening at /root/.gunicorn/gunicorn.ctl
+{"ts": "2026-12-04T09:30:39.390267+00:00", "level": "INFO", "msg": "application started", "owner": "STUDENT_ID_HERE"}
+{"ts": "2026-12-04T09:30:41.169281+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.3}
+{"ts": "2026-12-04T09:30:41.175764+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.182802+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.193434+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.200108+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.210801+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.217503+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.3}
+{"ts": "2026-12-04T09:30:41.223812+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.232447+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.239110+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.245960+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.253907+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.260680+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.267728+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.274581+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.282684+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.289736+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.296696+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.304087+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.311323+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.318296+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.324602+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.332301+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.339059+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.346689+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.351780+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.357624+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.365059+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.370796+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.376717+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.383636+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.389358+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.395170+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.401949+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.409192+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.415062+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.420787+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.427180+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.432755+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.438061+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.444548+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.449098+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.455528+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.460020+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.466216+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.470859+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.475222+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.481070+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.490062+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.494509+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.500359+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.506610+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.513057+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.517798+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.524292+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.529108+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.533705+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.539818+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.544537+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.549100+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.554533+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.560183+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.566823+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.571946+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.577761+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.583003+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.588026+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.594347+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.600648+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.606830+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.612692+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.619234+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.626020+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.632598+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.638926+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.644786+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.650582+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.656144+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.662620+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.668093+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.674701+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.681113+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.686599+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.692770+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.699540+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.706146+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.712706+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.719285+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.724680+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.730410+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.736905+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.742145+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.748391+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.753410+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.759674+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.764677+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.771627+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.776567+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.782709+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.787714+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.793298+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.799883+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.806463+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.811934+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.818529+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.825312+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.831433+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.837908+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.844466+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.850823+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.857073+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.863643+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.2}
+{"ts": "2026-12-04T09:30:41.870065+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.877145+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.883446+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.889883+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.896238+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.903197+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 201, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.909883+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos", "status": 200, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.916383+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.0}
+{"ts": "2026-12-04T09:30:41.923710+00:00", "level": "WARNING", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos/9999", "status": 404, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.930565+00:00", "level": "WARNING", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos/9999", "status": 404, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.937051+00:00", "level": "WARNING", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/todos/9999", "status": 404, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.943752+00:00", "level": "WARNING", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "POST", "path": "/todos", "status": 400, "ms": 0.1}
+{"ts": "2026-12-04T09:30:41.952917+00:00", "level": "ERROR", "msg": "simulated failure", "owner": "STUDENT_ID_HERE", "exc": "Traceback (most recent call last):\n  File \"/home/claude/esof401-todo-observe/app/main.py\", line 111, in boom\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"ts": "2026-12-04T09:30:41.953957+00:00", "level": "ERROR", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/error", "status": 500, "ms": 1.0}
+{"ts": "2026-12-04T09:30:41.960658+00:00", "level": "ERROR", "msg": "simulated failure", "owner": "STUDENT_ID_HERE", "exc": "Traceback (most recent call last):\n  File \"/home/claude/esof401-todo-observe/app/main.py\", line 111, in boom\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"ts": "2026-12-04T09:30:41.961178+00:00", "level": "ERROR", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/error", "status": 500, "ms": 0.5}
+{"ts": "2026-12-04T09:30:41.967849+00:00", "level": "ERROR", "msg": "simulated failure", "owner": "STUDENT_ID_HERE", "exc": "Traceback (most recent call last):\n  File \"/home/claude/esof401-todo-observe/app/main.py\", line 111, in boom\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"ts": "2026-12-04T09:30:41.968204+00:00", "level": "ERROR", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/error", "status": 500, "ms": 0.3}
+{"ts": "2026-12-04T09:30:41.974440+00:00", "level": "ERROR", "msg": "simulated failure", "owner": "STUDENT_ID_HERE", "exc": "Traceback (most recent call last):\n  File \"/home/claude/esof401-todo-observe/app/main.py\", line 111, in boom\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"ts": "2026-12-04T09:30:41.974793+00:00", "level": "ERROR", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/error", "status": 500, "ms": 0.3}
+{"ts": "2026-12-04T09:30:41.981307+00:00", "level": "ERROR", "msg": "simulated failure", "owner": "STUDENT_ID_HERE", "exc": "Traceback (most recent call last):\n  File \"/home/claude/esof401-todo-observe/app/main.py\", line 111, in boom\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"ts": "2026-12-04T09:30:41.981705+00:00", "level": "ERROR", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/error", "status": 500, "ms": 0.4}
+{"ts": "2026-12-04T09:30:41.987930+00:00", "level": "ERROR", "msg": "simulated failure", "owner": "STUDENT_ID_HERE", "exc": "Traceback (most recent call last):\n  File \"/home/claude/esof401-todo-observe/app/main.py\", line 111, in boom\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"ts": "2026-12-04T09:30:41.988230+00:00", "level": "ERROR", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/error", "status": 500, "ms": 0.3}
+{"ts": "2026-12-04T09:30:41.995114+00:00", "level": "ERROR", "msg": "simulated failure", "owner": "STUDENT_ID_HERE", "exc": "Traceback (most recent call last):\n  File \"/home/claude/esof401-todo-observe/app/main.py\", line 111, in boom\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"ts": "2026-12-04T09:30:41.995412+00:00", "level": "ERROR", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/error", "status": 500, "ms": 0.3}
+{"ts": "2026-12-04T09:30:42.001571+00:00", "level": "ERROR", "msg": "simulated failure", "owner": "STUDENT_ID_HERE", "exc": "Traceback (most recent call last):\n  File \"/home/claude/esof401-todo-observe/app/main.py\", line 111, in boom\n    1 / 0\n    ~~^~~\nZeroDivisionError: division by zero"}
+{"ts": "2026-12-04T09:30:42.001860+00:00", "level": "ERROR", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/error", "status": 500, "ms": 0.3}
+{"ts": "2026-12-04T09:30:43.509422+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/slow", "status": 200, "ms": 1500.5}
+{"ts": "2026-12-04T09:30:45.018788+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/slow", "status": 200, "ms": 1500.5}
+{"ts": "2026-12-04T09:30:46.528159+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/demo/slow", "status": 200, "ms": 1500.3}
+{"ts": "2026-12-04T09:30:46.535860+00:00", "level": "INFO", "msg": "request handled", "owner": "STUDENT_ID_HERE", "method": "GET", "path": "/health", "status": 200, "ms": 0.1}
+[2026-12-04 12:30:46 +0300] [507] [INFO] Handling signal: term
+[2026-12-04 12:30:46 +0300] [509] [INFO] Worker exiting (pid: 509)
+[2026-12-04 12:30:46 +0300] [507] [INFO] Shutting down: Master

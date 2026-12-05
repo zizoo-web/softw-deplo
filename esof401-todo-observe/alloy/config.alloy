@@ -1,0 +1,36 @@
+// find running containers through the Docker socket
+discovery.docker "containers" {
+  host = "unix:///var/run/docker.sock"
+}
+
+// keep only our app container and give it a readable label
+discovery.relabel "app_only" {
+  targets = discovery.docker.containers.targets
+  rule {
+    source_labels = ["__meta_docker_container_name"]
+    regex         = "/todo-app"
+    action        = "keep"
+  }
+  rule {
+    source_labels = ["__meta_docker_container_name"]
+    regex         = "/(.*)"
+    target_label  = "container"
+  }
+}
+
+loki.source.docker "app" {
+  host       = "unix:///var/run/docker.sock"
+  targets    = discovery.relabel.app_only.output
+  forward_to = [loki.process.json.receiver]
+}
+
+// turn the JSON "level" field into a Loki label so we can filter by level
+loki.process "json" {
+  stage.json    { expressions = { level = "level" } }
+  stage.labels  { values = { level = "" } }
+  forward_to = [loki.write.local.receiver]
+}
+
+loki.write "local" {
+  endpoint { url = "http://loki:3100/loki/api/v1/push" }
+}
